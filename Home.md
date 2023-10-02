@@ -9,9 +9,9 @@
 1. [**O que é**](https://github.com/BeviProjects/bevi-icon/wiki/01-O-que-%C3%A9)
 2. [**Como começar**](https://github.com/BeviProjects/bevi-icon/wiki/02-Como-come%C3%A7ar)
 3. [**Propriedades**](https://github.com/BeviProjects/bevi-icon/wiki/03-Propriedades)
-   * [Nome](#)
-   * [Variante](#)
-   * [Tamanho](#)
-   * [Título](#)
+   * [Nome](https://github.com/BeviProjects/bevi-icon/wiki/03-Propriedades#nome)
+   * [Variante](https://github.com/BeviProjects/bevi-icon/wiki/03-Propriedades#variante)
+   * [Tamanho](https://github.com/BeviProjects/bevi-icon/wiki/03-Propriedades#tamanho)
+   * [Título](https://github.com/BeviProjects/bevi-icon/wiki/03-Propriedades#t%C3%ADtulo)
 4. [**Estilização**](https://github.com/BeviProjects/bevi-icon/wiki/04-Estiliza%C3%A7%C3%A3o)
 
