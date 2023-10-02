@@ -1,5 +1,3 @@
-# Bem‐vindo Bevi Icon!
-
 **Uma biblioteca de ícones voltada para projetos Bevi, oferecendo três variantes de modelos que permitem alterar cores e tamanhos de forma simplificada.**
 
 <br />
