@@ -75,6 +75,19 @@ Ao todo a biblioteca tem 4 variantes de ícones, são eles:
 <br />
 <br />
 
+# Weight
+
+O weight é referênte a largura de alguns ícones, normalmente são ícones que são simples, feito apenas com linhas, normalmente ícones de setas. E não temos todos os ícones desse modelo em todos os weights ainda, então o componente irá indicar quando está correto, e quando está errado.
+
+### Exemplo
+
+```jsx
+  <BvIcon name="arrowForward" weight={600} />
+```
+
+<br />
+<br />
+
 # Tamanho
 
 O tamanho é como você deseja que o ícone apareça em tela. Por padrão todos os ícones possuem o tamanho de 32x32 pixels. Porém é possível alterar com width ou height desejado, após definir uma das propriedades, por exemplo width, por padrão o height será alterado também, e caso deseja definir tamanhos diferentes de width e de height, ele vai compreender e se adaptar.
