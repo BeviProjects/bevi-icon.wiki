@@ -77,12 +77,12 @@ Ao todo a biblioteca tem 4 variantes de ícones, são eles:
 
 # Tamanho
 
-O tamanho é como você deseja que o ícone apareça em tela. Por padrão todos os ícones possuem o tamanho de 32x32 pixels. Porém é possível alterar como ele vai aparecer em tela preenchendo a pripriedade `size`. O valor descrito na propriedade leva com base o tamanho em [rem, onde o valor é multiplicado por 16 pixels](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units#ems_and_rems).
+O tamanho é como você deseja que o ícone apareça em tela. Por padrão todos os ícones possuem o tamanho de 32x32 pixels. Porém é possível alterar com width ou height desejado, após definir uma das propriedades, por exemplo width, por padrão o height será alterado também, e caso deseja definir tamanhos diferentes de width e de height, ele vai compreender e se adaptar.
 
 ### Exemplo
 
 ```jsx
-  <BvIcon name="arrowSelectorTool" size={4} />
+  <BvIcon name="arrowSelectorTool" width={256} />
 ```
 
 <br />
