@@ -11,7 +11,9 @@
 3. [**Propriedades**](https://github.com/BeviProjects/bevi-icon/wiki/03-Propriedades)
    * [Nome](https://github.com/BeviProjects/bevi-icon/wiki/03-Propriedades#nome)
    * [Variante](https://github.com/BeviProjects/bevi-icon/wiki/03-Propriedades#variante)
+   * [Weight](https://github.com/BeviProjects/bevi-icon/wiki/03-Propriedades#weight)
    * [Tamanho](https://github.com/BeviProjects/bevi-icon/wiki/03-Propriedades#tamanho)
    * [Título](https://github.com/BeviProjects/bevi-icon/wiki/03-Propriedades#t%C3%ADtulo)
 4. [**Estilização**](https://github.com/BeviProjects/bevi-icon/wiki/04-Estiliza%C3%A7%C3%A3o)
+5. [**Types disponíveis**](https://github.com/BeviProjects/bevi-icon/wiki/05-Types-disponíveis%C3%A7%C3%A3o)
 
